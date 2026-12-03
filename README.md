@@ -71,40 +71,40 @@ The global cloud data warehouse and vectorized query engine market is valued at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   True column-oriented DBMS with vectorized query execution processing data in arrays rather than individual values. Uses SIMD where beneficial, with limited runtime code generation support. Production-grade and widely deployed for real-time analytics.
 
-- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   In-process analytical database with push-based vectorized execution (2,048-row batches), automatic parallelization, and comprehensive optimizer (filter pushdown, join ordering, column pruning, statistics propagation).
 
-- **[Polars](https://github.com/pola-rs/polars)** [![GitHub stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
+- **[Polars](https://github.com/pola-rs/polars)** [![GitHub_Stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
   Blazingly fast DataFrame library in Rust built on Apache Arrow's columnar memory format, featuring multithreaded, SIMD-accelerated vectorized query execution and lazy evaluation.
 
-- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub_Stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
   High-performance open-source time-series database with column-oriented storage and SIMD-accelerated vectorized SQL execution for ultra-low-latency ingestion and analytical queries.
 
-- **[Apache Arrow](https://github.com/apache/arrow)** [![GitHub stars](https://img.shields.io/github/stars/apache/arrow?style=social&color=white)](https://github.com/apache/arrow/stargazers)  
+- **[Apache Arrow](https://github.com/apache/arrow)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/arrow?style=social&color=white)](https://github.com/apache/arrow/stargazers)  
   Cross-language columnar memory format and development platform. Zero-copy architecture enables multiple systems to share data without serialization; foundational to Dremio, BigQuery external access, and many vectorized engines.
 
-- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   Column-batch execution engine using Block-based processing with AVX2/NEON SIMD intrinsics. Row-based engine removed in v2.0; Pipeline scheduler interleaves CPU-intensive and IO-intensive stages across cores.
 
-- **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   Distributed SQL query engine designed for fast analytic queries against data of any size, using columnar in-memory pages and pipelined vectorized execution across federated data sources.
 
-- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   Fully vectorized execution engine with end-to-end columnar layout, SIMD-optimized operators, low-cardinality dictionaries, and a cascades-like cost-based optimizer. Reports 3–10× operator performance gains and 99 TPC-DS query support.
 
-- **[Apache DataFusion](https://github.com/apache/datafusion)** [![GitHub stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
+- **[Apache DataFusion](https://github.com/apache/datafusion)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
   Extensible query execution framework written in Rust that uses Apache Arrow as its in-memory format, serving as the foundation for multiple modern analytical databases and engines.
 
-- **[Daft](https://github.com/Eventual-Inc/Daft)** [![GitHub stars](https://img.shields.io/github/stars/Eventual-Inc/Daft?style=social&color=white)](https://github.com/Eventual-Inc/Daft/stargazers)  
+- **[Daft](https://github.com/Eventual-Inc/Daft)** [![GitHub_Stars](https://img.shields.io/github/stars/Eventual-Inc/Daft?style=social&color=white)](https://github.com/Eventual-Inc/Daft/stargazers)  
   Distributed dataframe library with vectorized execution for structured and unstructured data (images, audio, video); zero-copy memory sharing for custom Python functions.
 
-- **[Velox (Meta)](https://github.com/facebookincubator/velox)** [![GitHub stars](https://img.shields.io/github/stars/facebookincubator/velox?style=social&color=white)](https://github.com/facebookincubator/velox/stargazers)  
+- **[Velox (Meta)](https://github.com/facebookincubator/velox)** [![GitHub_Stars](https://img.shields.io/github/stars/facebookincubator/velox?style=social&color=white)](https://github.com/facebookincubator/velox/stargazers)  
   High-performance C++ query execution engine and columnar processing library designed as a composable framework for building analytical engines. Features vectorized expression evaluation, arena-based memory allocation, broadcast join caching, and dictionary encoding.
 
-- **[Kùzu](https://github.com/kuzudb/kuzu)** [![GitHub stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
+- **[Kùzu](https://github.com/kuzudb/kuzu)** [![GitHub_Stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
   Embedded property graph database with columnar storage and just-in-time query compilation for analytical graph traversals.
 
 
